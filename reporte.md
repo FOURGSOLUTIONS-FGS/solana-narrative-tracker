@@ -5,76 +5,76 @@ La sección **Nuevos Momentum** es la prioridad: son recién creados (< 48h) y y
 Por favor, analiza la rotación del dinero y dime cuál narrativa tiene mayor fuerza en este momento y en qué token específico del listado debería enfocar mi Photon para hacer un scalping rápido (+15% a +20%).
 
 ## 📌 🔥 NUEVOS MOMENTUM (candidatos a scalping AHORA)
-1. **$TENEO**
-   * Contrato: `8hC8vETj3Di9JsiFXh3vzCpyUfRYTeL9cEA79UrdQ2oJ`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/H5kb9njWZ1YzqgTm1rUcB8eue1BgPpAeBgHFjpvEbZLH)
-   * Edad: 12h 37m
-   * Market Cap: $236,408 | Liquidez: $59,516
-   * Vol 5m: $21,523 | Vol 1h: $419,101
-
-2. **$TA**
-   * Contrato: `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX)
-   * Edad: 3h 6m
-   * Market Cap: $512,809 | Liquidez: $53,539
-   * Vol 5m: $18,361 | Vol 1h: $519,604
-
-3. **$TOWN**
-   * Contrato: `Hua2idSeCeFDRjergyvcpYB5ryx3P545gT4DWXbZQ6tH`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/Gz3BB2mXZnLnQMxKRWj6eUYi9EyY8NyYEf8Fx5dGSe4B)
-   * Edad: 1d 0h
-   * Market Cap: $328,338 | Liquidez: $51,563
-   * Vol 5m: $17,359 | Vol 1h: $378,202
-
-4. **$PREDICT**
+1. **$PREDICT**
    * Contrato: `7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/4P1nKjnW8enijMRD7r9ueJT4ZuKrfRddC7K5boqTdyUy)
-   * Edad: 10h 51m
-   * Market Cap: $597,530 | Liquidez: $201,105
-   * Vol 5m: $12,099 | Vol 1h: $280,397
+   * Edad: 11h 51m
+   * Market Cap: $705,864 | Liquidez: $134,138
+   * Vol 5m: $93,526 | Vol 1h: $1,444,799
 
-5. **$UOF**
-   * Contrato: `FcztRZq7M2vjvKBBsH3odgHqmPtVwnrq6t9eq79pump`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP)
-   * Edad: 18h 30m
-   * Market Cap: $2,601,321,823 | Liquidez: $3,244,908
-   * Vol 5m: $7,411 | Vol 1h: $336,480
+2. **$CALYPSO**
+   * Contrato: `HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh)
+   * Edad: 5h 13m
+   * Market Cap: $1,520,030 | Liquidez: $125,149
+   * Vol 5m: $42,360 | Vol 1h: $424,637
+
+3. **$TENEO**
+   * Contrato: `8hC8vETj3Di9JsiFXh3vzCpyUfRYTeL9cEA79UrdQ2oJ`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/H5kb9njWZ1YzqgTm1rUcB8eue1BgPpAeBgHFjpvEbZLH)
+   * Edad: 13h 38m
+   * Market Cap: $256,807 | Liquidez: $47,305
+   * Vol 5m: $17,186 | Vol 1h: $362,895
+
+4. **$CALYPSO**
+   * Contrato: `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/HCFEit8q3xkxj1GV6qRUMDLreWHHy3njtyEFQb3KEeLr)
+   * Edad: 4h 24m
+   * Market Cap: $542,138 | Liquidez: $66,005
+   * Vol 5m: $8,090 | Vol 1h: $67,815
+
+5. **$TA**
+   * Contrato: `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX)
+   * Edad: 4h 6m
+   * Market Cap: $465,272 | Liquidez: $51,587
+   * Vol 5m: $6,780 | Vol 1h: $267,369
 
 ## 📌 NARRATIVA: Otros Graduados
 1. **$ANT**
    * Contrato: `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt)
-   * Edad: 22d 4h
-   * Market Cap: $6,025,224 | Liquidez: $51,439
-   * Vol 5m: $10,390 | Vol 1h: $343,654
+   * Edad: 22d 5h
+   * Market Cap: $6,049,228 | Liquidez: $100,310
+   * Vol 5m: $24,284 | Vol 1h: $318,521
 
-2. **$FRONTIER**
-   * Contrato: `58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/2yAWrnLhNdUqm3bz2JRYY3CrY8jMoDdzxWf1EG2ZdcsV)
-   * Edad: 53d 5h
-   * Market Cap: $174,493 | Liquidez: $49,585
-   * Vol 5m: $18,610 | Vol 1h: $535,803
-
-3. **$CASH**
-   * Contrato: `CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w)
-   * Edad: 225d 0h
-   * Market Cap: $135,248,191 | Liquidez: $2,673,278
-   * Vol 5m: $5,194 | Vol 1h: $79,224
-
-4. **$TOWN**
-   * Contrato: `Hua2idSeCeFDRjergyvcpYB5ryx3P545gT4DWXbZQ6tH`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/Gz3BB2mXZnLnQMxKRWj6eUYi9EyY8NyYEf8Fx5dGSe4B)
-   * Edad: 1d 0h
-   * Market Cap: $328,338 | Liquidez: $51,563
-   * Vol 5m: $17,359 | Vol 1h: $378,202
-
-5. **$TENEO**
+2. **$TENEO**
    * Contrato: `8hC8vETj3Di9JsiFXh3vzCpyUfRYTeL9cEA79UrdQ2oJ`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/H5kb9njWZ1YzqgTm1rUcB8eue1BgPpAeBgHFjpvEbZLH)
-   * Edad: 12h 37m
-   * Market Cap: $236,408 | Liquidez: $59,516
-   * Vol 5m: $21,523 | Vol 1h: $419,101
+   * Edad: 13h 38m
+   * Market Cap: $256,807 | Liquidez: $47,305
+   * Vol 5m: $17,186 | Vol 1h: $362,895
+
+3. **$CALYPSO**
+   * Contrato: `HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh)
+   * Edad: 5h 13m
+   * Market Cap: $1,520,030 | Liquidez: $125,149
+   * Vol 5m: $42,360 | Vol 1h: $424,637
+
+4. **$TA**
+   * Contrato: `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX)
+   * Edad: 4h 6m
+   * Market Cap: $465,272 | Liquidez: $51,587
+   * Vol 5m: $6,780 | Vol 1h: $267,369
+
+5. **$PREDICT**
+   * Contrato: `7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/4P1nKjnW8enijMRD7r9ueJT4ZuKrfRddC7K5boqTdyUy)
+   * Edad: 11h 51m
+   * Market Cap: $705,864 | Liquidez: $134,138
+   * Vol 5m: $93,526 | Vol 1h: $1,444,799
 
 ---
 Analiza detalladamente estos datos bajo las reglas de Domin y Wood (baja tenencia, evitar bundling, priorizar volumen en 5m sobre Mcap). Dale más peso a la sección Nuevos Momentum y a la edad de cada token — más nuevo y con volumen ya activo es justo lo que hace falta para un scalp de minutos. ¡Dame mi plan de batalla rápido!
