@@ -5,76 +5,63 @@ La sección **Nuevos Momentum** es la prioridad: son recién creados (< 48h) y y
 Por favor, analiza la rotación del dinero y dime cuál narrativa tiene mayor fuerza en este momento y en qué token específico del listado debería enfocar mi Photon para hacer un scalping rápido (+15% a +20%).
 
 ## 📌 🔥 NUEVOS MOMENTUM (candidatos a scalping AHORA)
-1. **$BEAT**
-   * Contrato: `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2)
-   * Edad: 1h 5m
-   * Market Cap: $773,312 | Liquidez: $63,358
-   * Vol 5m: $326,543 | Vol 1h: $2,912,713
+1. **$TOWN**
+   * Contrato: `8ZjA9NDQYwp4ekPLuiPk7K8jKvuNW7YKUiaYYDKY3QB9`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/4QNPHRToed63LdB5WzM1uBcZvPpsTXKj7wJ3ohgmV9Rb)
+   * Edad: 20h 34m
+   * Market Cap: $295,701 | Liquidez: $58,724
+   * Vol 5m: $20,676 | Vol 1h: $432,100
 
-2. **$PREDICT**
-   * Contrato: `7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/4P1nKjnW8enijMRD7r9ueJT4ZuKrfRddC7K5boqTdyUy)
-   * Edad: 16h 48m
-   * Market Cap: $1,420,530 | Liquidez: $126,499
-   * Vol 5m: $148,482 | Vol 1h: $871,473
+2. **$TENEO**
+   * Contrato: `9TgEPgYkzwYHfm4fE7wuuYCqg5pAtKnb1dpq9pLgPCZZ`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/2drKgCaA216TyGHDqRMLQ9cKmw7q8BEUeUTPyKqhZScJ)
+   * Edad: 13h 41m
+   * Market Cap: $267,805 | Liquidez: $48,516
+   * Vol 5m: $17,412 | Vol 1h: $348,486
 
-3. **$TENEO**
-   * Contrato: `8hC8vETj3Di9JsiFXh3vzCpyUfRYTeL9cEA79UrdQ2oJ`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/H5kb9njWZ1YzqgTm1rUcB8eue1BgPpAeBgHFjpvEbZLH)
-   * Edad: 18h 34m
-   * Market Cap: $300,362 | Liquidez: $56,430
-   * Vol 5m: $31,170 | Vol 1h: $413,205
-
-4. **$UOF**
-   * Contrato: `FcztRZq7M2vjvKBBsH3odgHqmPtVwnrq6t9eq79pump`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP)
-   * Edad: 1d 0h
-   * Market Cap: $2,779,726,262 | Liquidez: $3,375,656
-   * Vol 5m: $13,234 | Vol 1h: $66,106
-
-5. **$TA**
+3. **$TA**
    * Contrato: `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX)
-   * Edad: 9h 3m
-   * Market Cap: $211,615 | Liquidez: $36,188
-   * Vol 5m: $11,531 | Vol 1h: $100,105
+   * Edad: 1d 1h
+   * Market Cap: $321,142 | Liquidez: $46,116
+   * Vol 5m: $617 | Vol 1h: $43,039
 
-## 📌 NARRATIVA: Otros Graduados
-1. **$ANT**
-   * Contrato: `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt)
-   * Edad: 22d 10h
-   * Market Cap: $6,054,020 | Liquidez: $174,859
-   * Vol 5m: $24,523 | Vol 1h: $238,998
+4. **$UOF**
+   * Contrato: `PYdueaqHz6i4qC5Ae4RXCjx4MEaCK2PPUF2uzFkpump`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/CFbnEbxiy5VB2d9cBz5dGKGAbuS9uP9NwoNvdrYHpYpz)
+   * Edad: 1d 17h
+   * Market Cap: $359,761,814 | Liquidez: $1,215,445
+   * Vol 5m: $440 | Vol 1h: $7,907
 
-2. **$CBBTC**
-   * Contrato: `cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS)
-   * Edad: 553d 18h
-   * Market Cap: $5,087,825,336 | Liquidez: $81,980
-   * Vol 5m: $7,336 | Vol 1h: $58,070
-
-3. **$MUSK**
-   * Contrato: `D4BPL1zvhhJbxUdgi2qVUtjx4jeQWyUr2PAUjKc9rN5x`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/GeUkx21Vc6yg63YZ1BdXY95ZATm9LeBYCgSN1uJ3o18S)
-   * Edad: 225d 6h
-   * Market Cap: $329,269,854 | Liquidez: $105,162
-   * Vol 5m: $5,293 | Vol 1h: $69,815
-
-4. **$CALYPSO**
+5. **$CALYPSO**
    * Contrato: `HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/CGYimoYQUVTpcQ8bpsag2nyHdUHEJnxvr2XDtyRb5SBN)
-   * Edad: 10h 7m
-   * Market Cap: $1,032,093 | Liquidez: $67,189
-   * Vol 5m: $7,642 | Vol 1h: $58,756
+   * Edad: 1d 2h
+   * Market Cap: $1,596,815 | Liquidez: $70,786
+   * Vol 5m: $325 | Vol 1h: $6,311
 
-5. **$JLP**
-   * Contrato: `27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb)
-   * Edad: 225d 6h
-   * Market Cap: $575,248,789 | Liquidez: $414,779
-   * Vol 5m: $5,306 | Vol 1h: $62,938
+## 📌 NARRATIVA: Cute Animals Giga
+1. **$GIGA**
+   * Contrato: `63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar)
+   * Edad: 225d 22h
+   * Market Cap: $13,888,709 | Liquidez: $1,009,700
+   * Vol 5m: $1,363 | Vol 1h: $97,297
+
+## 📌 NARRATIVA: Otros Graduados
+1. **$TOWN**
+   * Contrato: `8ZjA9NDQYwp4ekPLuiPk7K8jKvuNW7YKUiaYYDKY3QB9`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/4QNPHRToed63LdB5WzM1uBcZvPpsTXKj7wJ3ohgmV9Rb)
+   * Edad: 20h 34m
+   * Market Cap: $295,701 | Liquidez: $58,724
+   * Vol 5m: $20,676 | Vol 1h: $432,100
+
+2. **$TENEO**
+   * Contrato: `9TgEPgYkzwYHfm4fE7wuuYCqg5pAtKnb1dpq9pLgPCZZ`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/2drKgCaA216TyGHDqRMLQ9cKmw7q8BEUeUTPyKqhZScJ)
+   * Edad: 13h 41m
+   * Market Cap: $267,805 | Liquidez: $48,516
+   * Vol 5m: $17,412 | Vol 1h: $348,486
 
 ---
 Analiza detalladamente estos datos bajo las reglas de Domin y Wood (baja tenencia, evitar bundling, priorizar volumen en 5m sobre Mcap). Dale más peso a la sección Nuevos Momentum y a la edad de cada token — más nuevo y con volumen ya activo es justo lo que hace falta para un scalp de minutos. ¡Dame mi plan de batalla rápido!
