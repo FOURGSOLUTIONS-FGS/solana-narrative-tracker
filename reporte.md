@@ -8,96 +8,82 @@ Por favor, analiza la rotación del dinero y dime cuál narrativa tiene mayor fu
 1. **$TENEO**
    * Contrato: `9TgEPgYkzwYHfm4fE7wuuYCqg5pAtKnb1dpq9pLgPCZZ`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/2drKgCaA216TyGHDqRMLQ9cKmw7q8BEUeUTPyKqhZScJ)
-   * Edad: 19h 23m
-   * Market Cap: $289,296 | Liquidez: $55,908
-   * Vol 5m: $30,979 | Vol 1h: $407,499
+   * Edad: 19h 58m
+   * Market Cap: $298,804 | Liquidez: $57,785
+   * Vol 5m: $33,118 | Vol 1h: $416,933
 
-2. **$BEPE**
-   * Contrato: `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/AicRYAKeHjwCWUW2ihrSZkpafqoQ83AhBGLwXzw7NzYY)
-   * Edad: 4h 13m
-   * Market Cap: $287,202 | Liquidez: $36,069
-   * Vol 5m: $16,843 | Vol 1h: $223,437
-
-3. **$BEATCAT**
+2. **$BEATCAT**
    * Contrato: `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/AoDhuwdX8SuoN4UjzLtiwT6PWhWGkd2AbmF2U2KkqcQQ)
-   * Edad: 5h 11m
-   * Market Cap: $1,179,676 | Liquidez: $89,421
-   * Vol 5m: $14,122 | Vol 1h: $121,136
+   * Edad: 5h 46m
+   * Market Cap: $1,098,280 | Liquidez: $86,608
+   * Vol 5m: $3,455 | Vol 1h: $57,589
+
+3. **$TRUMPMAS**
+   * Contrato: `C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/3HhjPttun3Wr1DzHUKtwk6bPyniisjYf57vBXGAHay59)
+   * Edad: 3h 37m
+   * Market Cap: $436,396 | Liquidez: $44,340
+   * Vol 5m: $3,005 | Vol 1h: $53,079
 
 4. **$XQC**
    * Contrato: `7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/GdF4xCdzs3Lkg5QYoVs6eJK451bVsgiCoC18FhmbNNX3)
-   * Edad: 2h 49m
-   * Market Cap: $260,479 | Liquidez: $46,780
-   * Vol 5m: $5,667 | Vol 1h: $29,755
+   * Edad: 3h 24m
+   * Market Cap: $245,466 | Liquidez: $45,155
+   * Vol 5m: $1,655 | Vol 1h: $28,303
 
-5. **$TRUMPMAS**
-   * Contrato: `C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/3HhjPttun3Wr1DzHUKtwk6bPyniisjYf57vBXGAHay59)
-   * Edad: 3h 2m
-   * Market Cap: $371,734 | Liquidez: $40,476
-   * Vol 5m: $2,185 | Vol 1h: $158,399
+5. **$UOF**
+   * Contrato: `PYdueaqHz6i4qC5Ae4RXCjx4MEaCK2PPUF2uzFkpump`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/CFbnEbxiy5VB2d9cBz5dGKGAbuS9uP9NwoNvdrYHpYpz)
+   * Edad: 1d 23h
+   * Market Cap: $289,808,095 | Liquidez: $1,089,407
+   * Vol 5m: $579 | Vol 1h: $8,099
 
 ## 📌 NARRATIVA: PolitiFi
 1. **$TRUMPMAS**
    * Contrato: `C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/3HhjPttun3Wr1DzHUKtwk6bPyniisjYf57vBXGAHay59)
-   * Edad: 3h 2m
-   * Market Cap: $371,734 | Liquidez: $40,476
-   * Vol 5m: $2,185 | Vol 1h: $158,399
+   * Edad: 3h 37m
+   * Market Cap: $436,396 | Liquidez: $44,340
+   * Vol 5m: $3,005 | Vol 1h: $53,079
 
 ## 📌 NARRATIVA: Cute Animals Giga
 1. **$BEATCAT**
    * Contrato: `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/AoDhuwdX8SuoN4UjzLtiwT6PWhWGkd2AbmF2U2KkqcQQ)
-   * Edad: 5h 11m
-   * Market Cap: $1,179,676 | Liquidez: $89,421
-   * Vol 5m: $14,122 | Vol 1h: $121,136
+   * Edad: 5h 46m
+   * Market Cap: $1,098,280 | Liquidez: $86,608
+   * Vol 5m: $3,455 | Vol 1h: $57,589
 
 2. **$GIGA**
    * Contrato: `63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar)
    * Edad: 226d 4h
-   * Market Cap: $13,545,740 | Liquidez: $997,301
-   * Vol 5m: $2,549 | Vol 1h: $25,841
+   * Market Cap: $13,623,163 | Liquidez: $1,005,164
+   * Vol 5m: $483 | Vol 1h: $7,726
 
 ## 📌 NARRATIVA: Otros Graduados
-1. **$ANT**
-   * Contrato: `ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt)
-   * Edad: 23d 9h
-   * Market Cap: $5,621,821 | Liquidez: $52,984
-   * Vol 5m: $5,021 | Vol 1h: $39,199
-
-2. **$MUSK**
+1. **$MUSK**
    * Contrato: `D4BPL1zvhhJbxUdgi2qVUtjx4jeQWyUr2PAUjKc9rN5x`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/GeUkx21Vc6yg63YZ1BdXY95ZATm9LeBYCgSN1uJ3o18S)
-   * Edad: 226d 4h
-   * Market Cap: $329,145,778 | Liquidez: $107,429
-   * Vol 5m: $5,503 | Vol 1h: $69,479
+   * Edad: 226d 5h
+   * Market Cap: $329,329,262 | Liquidez: $107,472
+   * Vol 5m: $5,144 | Vol 1h: $69,892
 
-3. **$KMNO**
-   * Contrato: `KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK)
-   * Edad: 793d 19h
-   * Market Cap: $114,996,898 | Liquidez: $1,172,829
-   * Vol 5m: $5,411 | Vol 1h: $40,106
+2. **$PUNCH**
+   * Contrato: `NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`
+   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss)
+   * Edad: 296d 11h
+   * Market Cap: $1,941,281 | Liquidez: $60,533
+   * Vol 5m: $7,746 | Vol 1h: $42,369
 
-4. **$TENEO**
+3. **$TENEO**
    * Contrato: `9TgEPgYkzwYHfm4fE7wuuYCqg5pAtKnb1dpq9pLgPCZZ`
    * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/2drKgCaA216TyGHDqRMLQ9cKmw7q8BEUeUTPyKqhZScJ)
-   * Edad: 19h 23m
-   * Market Cap: $289,296 | Liquidez: $55,908
-   * Vol 5m: $30,979 | Vol 1h: $407,499
-
-5. **$BEPE**
-   * Contrato: `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
-   * 🔫 [Abrir en Photon](https://photon-sol.tinyastro.io/en/lp/AicRYAKeHjwCWUW2ihrSZkpafqoQ83AhBGLwXzw7NzYY)
-   * Edad: 4h 13m
-   * Market Cap: $287,202 | Liquidez: $36,069
-   * Vol 5m: $16,843 | Vol 1h: $223,437
+   * Edad: 19h 58m
+   * Market Cap: $298,804 | Liquidez: $57,785
+   * Vol 5m: $33,118 | Vol 1h: $416,933
 
 ---
 Analiza detalladamente estos datos bajo las reglas de Domin y Wood (baja tenencia, evitar bundling, priorizar volumen en 5m sobre Mcap). Dale más peso a la sección Nuevos Momentum y a la edad de cada token — más nuevo y con volumen ya activo es justo lo que hace falta para un scalp de minutos. ¡Dame mi plan de batalla rápido!
